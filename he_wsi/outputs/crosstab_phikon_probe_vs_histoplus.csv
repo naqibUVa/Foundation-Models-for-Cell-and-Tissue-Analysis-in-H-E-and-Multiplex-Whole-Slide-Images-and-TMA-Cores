@@ -1,0 +1,6 @@
+phikon_probe,Apoptotic Body,Cancer cell,Endothelial Cell,Eosinophils,Epithelial,Fibroblasts,Lymphocytes,Macrophages,Minor Stromal Cell,Mitotic Figures,Neutrophils,Plasmocytes
+Connective,18,793,15,26,8,390,805,217,1,4,8,58
+Dead,2,0,0,1,0,0,8,1,0,0,3,2
+Inflammatory,12,114,9,67,8,111,3681,171,2,2,35,155
+Neoplastic,0,412,4,1,2,48,23,30,0,0,0,8
+Non-Neoplastic Epithelial,1,12,0,0,1,17,160,40,0,0,0,7

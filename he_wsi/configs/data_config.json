@@ -1,0 +1,19 @@
+{
+  "dataset": "TCGA-HNSC (The Cancer Genome Atlas - Head and Neck Squamous Cell Carcinoma)",
+  "source_portal": "NCI Genomic Data Commons (GDC) Open-Access API",
+  "gdc_file_id": "4a1d3e85-21a8-493f-bc5a-663e3299113c",
+  "slide_id": "TCGA-F7-A50J-01Z-00-DX1",
+  "file_name": "TCGA-F7-A50J-01Z-00-DX1.D754F90E-8C16-4EFB-97A4-27591CBC250D.svs",
+  "source_url": "https://api.gdc.cancer.gov/data/4a1d3e85-21a8-493f-bc5a-663e3299113c",
+  "case_submitter_id": "TCGA-F7-A50J",
+  "primary_site": "Oral Tongue (Other and unspecified parts of tongue)",
+  "license": "TCGA / NCI GDC Open-Access Tier (permissive research use and derivatives with attribution)",
+  "download_date": "2026-12-06",
+  "objective_power": 40,
+  "mpp_x": 0.2456,
+  "mpp_y": 0.2456,
+  "crop_x0": 8128,
+  "crop_y0": 24386,
+  "crop_width": 4096,
+  "crop_height": 4096
+}

@@ -1,0 +1,34 @@
+{
+  "method_id": "phikon_probe",
+  "total_cells": 8454,
+  "runtime_sec": 23.4,
+  "cells_per_sec": 361.2,
+  "class_counts": {
+    "Inflammatory": 4802,
+    "Connective": 2794,
+    "Neoplastic": 576,
+    "Non-Neoplastic Epithelial": 263,
+    "Dead": 19
+  },
+  "hardware": {
+    "host": "udc-an38-5",
+    "cpu_count": 48,
+    "device": "cuda",
+    "gpu_name": "NVIDIA RTX A6000",
+    "peak_vram_gb": 4.256
+  },
+  "config": {
+    "method_id": "phikon_probe",
+    "display_name": "Phikon-v2 + PanNuke Probe",
+    "model_version": "owkin/phikon-v2 (ViT-Large/16, 307M params, DINOv2)",
+    "weights": "owkin/phikon-v2 (public HuggingFace) + LogisticRegression trained on RationAI/PanNuke fold1+2",
+    "input_magnification": "Nucleus context 64x64 px (~15.7x15.7 um at 40x) resized to 224x224 px",
+    "segmentation_source": "cellpose",
+    "probe_max_per_class_train": 3000,
+    "probe_C": 1.0,
+    "stain_normalization": "ImageNet / Phikon-v2 AutoImageProcessor mean-std normalization",
+    "batch_size": 256,
+    "precision": "float16",
+    "gated_access": false
+  }
+}

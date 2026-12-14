@@ -1,0 +1,32 @@
+{
+  "method_id": "cellpose",
+  "total_cells": 8454,
+  "runtime_sec": 31.71,
+  "cells_per_sec": 266.6,
+  "class_counts": {
+    "Nucleus": 8454
+  },
+  "hardware": {
+    "host": "udc-an38-5",
+    "cpu_count": 48,
+    "device": "cuda",
+    "gpu_name": "NVIDIA RTX A6000",
+    "peak_vram_gb": 3.619
+  },
+  "config": {
+    "method_id": "cellpose",
+    "display_name": "Cellpose-SAM (cpsam_v2)",
+    "model_version": "cellpose 4.2.1.1 (cpsam_v2)",
+    "weights": "Cellpose-SAM built-in public weights (cpsam_v2)",
+    "input_magnification": "40x (0.2456 um/px)",
+    "patch_size": 1024,
+    "overlap": 160,
+    "diameter": null,
+    "flow_threshold": 0.4,
+    "cellprob_threshold": 0.0,
+    "bsize": 256,
+    "batch_size": 32,
+    "stain_normalization": "Per-tile 1-99 percentile normalization (Cellpose default)",
+    "gated_access": false
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "method_id": "histoplus",
+  "total_cells": 8223,
+  "runtime_sec": 16.84,
+  "cells_per_sec": 488.2,
+  "class_counts": {
+    "Lymphocytes": 4768,
+    "Cancer cell": 1557,
+    "Fibroblasts": 737,
+    "Macrophages": 572,
+    "Plasmocytes": 235,
+    "Eosinophils": 107,
+    "Red blood cell": 55,
+    "Neutrophils": 53,
+    "Apoptotic Body": 51,
+    "Endothelial Cell": 50,
+    "Epithelial": 25,
+    "Mitotic Figures": 7,
+    "Minor Stromal Cell": 6
+  },
+  "hardware": {
+    "host": "udc-ba05-38",
+    "cpu_count": 96,
+    "device": "cuda",
+    "gpu_name": "NVIDIA A40",
+    "peak_vram_gb": 20.713
+  },
+  "config": {
+    "method_id": "histoplus",
+    "display_name": "HistoPLUS (CellViT + H0-mini)",
+    "model_version": "histoplus 1.0.0 (CellViT + Bioptimus H0-mini ~86M ViT)",
+    "weights": "owkin/histoplus + bioptimus/H0-mini (HuggingFace)",
+    "input_magnification": "40x (mpp=0.25 configured; slide 0.2456 um/px)",
+    "patch_size": 784,
+    "overlap": 160,
+    "stride": 624,
+    "np_threshold": 0.5,
+    "min_instance_pixels": 10,
+    "stain_normalization": "H0-mini ImageNet/histology transform",
+    "batch_size": 16,
+    "precision": "float16 (AMP)",
+    "gated_access": true,
+    "gated_note": "Requires free HuggingFace access acceptance on owkin/histoplus and bioptimus/H0-mini"
+  }
+}

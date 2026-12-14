@@ -1,0 +1,42 @@
+# Raw slides, large intermediates, caches, and local environments
+he_wsi/data/raw/
+he_wsi/data/*.svs
+he_wsi/data/*.ndpi
+he_wsi/data/*.tiff
+he_wsi/data/*.tif
+he_wsi/data/crop_tcga_hnsc_*.png
+!he_wsi/data/*_preview.png
+
+# Model checkpoints & caches
+models/
+weights/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.h5
+*.hdf5
+*.onnx
+.cache/
+huggingface/
+
+# Large GeoJSON / intermediate arrays (keep compact summary/figures tracked, or adjust as needed)
+# Note: Demo cropped GeoJSON outputs (<15 MB) can be kept tracked or ignored per GitHub limit;
+# large (>50 MB) files are always ignored below:
+*.npy
+*.npz
+*.parquet
+*.pkl
+*.tmp
+
+# Logs & OS artifacts
+logs/
+*.log
+*.out
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+._*
+.env

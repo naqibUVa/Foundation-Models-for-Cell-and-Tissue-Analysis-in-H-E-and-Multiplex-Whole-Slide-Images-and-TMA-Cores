@@ -1,0 +1,108 @@
+{
+  "crop_image": "data/crop_tcga_hnsc_4096.png",
+  "crop_metadata": "data/crop_metadata.json",
+  "mpp": 0.2456,
+  "min_nucleus_area_px": 16.0,
+  "watershed": {
+    "method_id": "watershed",
+    "display_name": "Hematoxylin-OD Watershed (Classical)",
+    "weights": "None (deterministic stain deconvolution + Otsu + distance watershed)",
+    "input_magnification": "40x (0.2456 um/px)",
+    "patch_size": 1024,
+    "overlap": 160,
+    "gaussian_sigma": 1.2,
+    "min_peak_distance_px": 7,
+    "stain_normalization": "Beer-Lambert RGB2HED Hematoxylin channel + per-tile Otsu threshold",
+    "batch_size": 1,
+    "num_workers": 8,
+    "gated_access": false
+  },
+  "cellpose": {
+    "method_id": "cellpose",
+    "display_name": "Cellpose-SAM (cpsam_v2)",
+    "model_version": "cellpose 4.2.1.1 (cpsam_v2)",
+    "weights": "Cellpose-SAM built-in public weights (cpsam_v2)",
+    "input_magnification": "40x (0.2456 um/px)",
+    "patch_size": 1024,
+    "overlap": 160,
+    "diameter": null,
+    "flow_threshold": 0.4,
+    "cellprob_threshold": 0.0,
+    "bsize": 256,
+    "batch_size": 32,
+    "stain_normalization": "Per-tile 1-99 percentile normalization (Cellpose default)",
+    "gated_access": false
+  },
+  "hovernet": {
+    "method_id": "hovernet",
+    "display_name": "HoVer-Net (PanNuke)",
+    "model_version": "TIAToolbox 2.0.1 HoVerNet fast",
+    "weights": "TIACentre/TIAToolbox_pretrained_weights (hovernet_fast-pannuke.pth)",
+    "input_magnification": "40x (model target 0.25 um/px, slide 0.2456 um/px)",
+    "patch_size": 256,
+    "patch_output_size": 164,
+    "stride": 164,
+    "overlap": 92,
+    "stain_normalization": "None (RGB [0, 255] raw intensity per HoVer-Net PanNuke spec)",
+    "batch_size": 64,
+    "postproc_workers": 12,
+    "gated_access": false
+  },
+  "phikon_probe": {
+    "method_id": "phikon_probe",
+    "display_name": "Phikon-v2 + PanNuke Probe",
+    "model_version": "owkin/phikon-v2 (ViT-Large/16, 307M params, DINOv2)",
+    "weights": "owkin/phikon-v2 (public HuggingFace) + LogisticRegression trained on RationAI/PanNuke fold1+2",
+    "input_magnification": "Nucleus context 64x64 px (~15.7x15.7 um at 40x) resized to 224x224 px",
+    "segmentation_source": "cellpose",
+    "probe_max_per_class_train": 3000,
+    "probe_C": 1.0,
+    "stain_normalization": "ImageNet / Phikon-v2 AutoImageProcessor mean-std normalization",
+    "batch_size": 256,
+    "precision": "float16",
+    "gated_access": false
+  },
+  "histoplus": {
+    "method_id": "histoplus",
+    "display_name": "HistoPLUS (CellViT + H0-mini)",
+    "model_version": "histoplus 1.0.0 (CellViT + Bioptimus H0-mini ~86M ViT)",
+    "weights": "owkin/histoplus + bioptimus/H0-mini (HuggingFace)",
+    "input_magnification": "40x (mpp=0.25 configured; slide 0.2456 um/px)",
+    "patch_size": 784,
+    "overlap": 160,
+    "stride": 624,
+    "np_threshold": 0.5,
+    "min_instance_pixels": 10,
+    "stain_normalization": "H0-mini ImageNet/histology transform",
+    "batch_size": 16,
+    "precision": "float16 (AMP)",
+    "gated_access": true,
+    "gated_note": "Requires free HuggingFace access acceptance on owkin/histoplus and bioptimus/H0-mini"
+  },
+  "zoom_regions": [
+    {
+      "name": "Zoom1_Tumor_Nest",
+      "title": "Zoom 1: Invasive Tumor Nest & Keratinization",
+      "x": 350,
+      "y": 350,
+      "w": 640,
+      "h": 640
+    },
+    {
+      "name": "Zoom2_Invasive_TIL_Front",
+      "title": "Zoom 2: Invasive Margin & Dense TILs",
+      "x": 2050,
+      "y": 1450,
+      "w": 640,
+      "h": 640
+    },
+    {
+      "name": "Zoom3_Stroma_Vessels",
+      "title": "Zoom 3: Desmoplastic Stroma & Microvessels",
+      "x": 2550,
+      "y": 2450,
+      "w": 640,
+      "h": 640
+    }
+  ]
+}

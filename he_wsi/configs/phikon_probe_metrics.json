@@ -1,0 +1,21 @@
+{
+  "dataset": "RationAI/PanNuke (public)",
+  "train_folds": [
+    "fold1",
+    "fold2"
+  ],
+  "eval_fold": "fold3",
+  "n_train": 13800,
+  "n_eval": 5000,
+  "train_time_sec": 322.08,
+  "fold3_accuracy": 0.6638,
+  "fold3_balanced_accuracy": 0.6638,
+  "fold3_macro_f1": 0.6637,
+  "classes": {
+    "0": "Neoplastic",
+    "1": "Inflammatory",
+    "2": "Connective",
+    "3": "Dead",
+    "4": "Non-Neoplastic Epithelial"
+  }
+}

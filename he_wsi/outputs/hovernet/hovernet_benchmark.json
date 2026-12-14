@@ -1,0 +1,35 @@
+{
+  "method_id": "hovernet",
+  "total_cells": 9406,
+  "runtime_sec": 20.14,
+  "cells_per_sec": 467.1,
+  "class_counts": {
+    "Inflammatory": 4622,
+    "Connective": 2385,
+    "Neoplastic": 1550,
+    "Dead": 789,
+    "Non-Neoplastic Epithelial": 60
+  },
+  "hardware": {
+    "host": "udc-ba05-38",
+    "cpu_count": 96,
+    "device": "cuda",
+    "gpu_name": "NVIDIA A40",
+    "peak_vram_gb": 14.635
+  },
+  "config": {
+    "method_id": "hovernet",
+    "display_name": "HoVer-Net (PanNuke)",
+    "model_version": "TIAToolbox 2.0.1 HoVerNet fast",
+    "weights": "TIACentre/TIAToolbox_pretrained_weights (hovernet_fast-pannuke.pth)",
+    "input_magnification": "40x (model target 0.25 um/px, slide 0.2456 um/px)",
+    "patch_size": 256,
+    "patch_output_size": 164,
+    "stride": 164,
+    "overlap": 92,
+    "stain_normalization": "None (RGB [0, 255] raw intensity per HoVer-Net PanNuke spec)",
+    "batch_size": 64,
+    "postproc_workers": 12,
+    "gated_access": false
+  }
+}

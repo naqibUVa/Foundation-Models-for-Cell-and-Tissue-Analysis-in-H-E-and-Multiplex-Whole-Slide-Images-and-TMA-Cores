@@ -1,0 +1,6 @@
+method_id,total_cells,median_area_um2,mean_conf,runtime_sec,cells_per_sec,device,tumor_epithelial,immune,stromal_vascular_muscle,dead_apoptotic,red_blood_cell,unclassified_nucleus
+watershed,7808,9.86,0.629,2.72,2874.4,NVIDIA RTX A6000,0,0,0,0,0,7808
+cellpose,8454,11.91,0.884,31.71,266.6,NVIDIA RTX A6000,0,0,0,0,0,8454
+hovernet,9406,12.97,0.864,20.14,467.1,NVIDIA A40,1610,4622,2385,789,0,0
+phikon_probe,8454,11.91,0.859,23.4,361.2,NVIDIA RTX A6000,839,4802,2794,19,0,0
+histoplus,8223,14.24,0.965,16.84,488.2,NVIDIA A40,1589,5735,793,51,55,0

@@ -1,0 +1,30 @@
+{
+  "method_id": "watershed",
+  "total_cells": 7808,
+  "runtime_sec": 2.72,
+  "cells_per_sec": 2874.4,
+  "class_counts": {
+    "Nucleus": 7808
+  },
+  "hardware": {
+    "host": "udc-an38-5",
+    "cpu_count": 48,
+    "device": "cpu (8 workers)",
+    "gpu_name": "NVIDIA RTX A6000",
+    "peak_vram_gb": 0.0
+  },
+  "config": {
+    "method_id": "watershed",
+    "display_name": "Hematoxylin-OD Watershed (Classical)",
+    "weights": "None (deterministic stain deconvolution + Otsu + distance watershed)",
+    "input_magnification": "40x (0.2456 um/px)",
+    "patch_size": 1024,
+    "overlap": 160,
+    "gaussian_sigma": 1.2,
+    "min_peak_distance_px": 7,
+    "stain_normalization": "Beer-Lambert RGB2HED Hematoxylin channel + per-tile Otsu threshold",
+    "batch_size": 1,
+    "num_workers": 8,
+    "gated_access": false
+  }
+}
